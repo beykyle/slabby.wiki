@@ -11,8 +11,12 @@ Features include real-time plotting and diagnostics, easy input file setup, and 
 # How to use:
 
 Called from the command line with one parameter: the path to the input file. 
-Ex:
-python Slabby.py ./slab1.ini
+Example:
+
+$ python Slabby.py ./slab1.ini
+
 In the above example, slab1.ini is the input file, and it lives in the local folder.
+
 The input file included in the repository, slab1.ini, has detailed instructions on it's use and setup.
+
 For inhomogeneous problems, a material data file must be included, as detailed in slab1.ini.
